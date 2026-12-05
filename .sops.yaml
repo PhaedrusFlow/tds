@@ -1,0 +1,7 @@
+# SOPS creation rules for the tds repo.
+# JGME peer reviews are encrypted to the Owner's GPG key (the pass-store
+# key of record) so they are readable only by the Owner and whomever he
+# designates by adding their fingerprint as a recipient here.
+creation_rules:
+  - path_regex: 'successbuilder/development/journal_reviewer/.*/review\.md$'
+    pgp: 341059A8D566DE30B4B67FC5FC89A70AC65168FD
