@@ -1,0 +1,15 @@
+{
+	"data": "ENC[AES256_GCM,data:u5nYxiUJUe+1TMqfQuNfujEqi8cslq1tRLoOUn0XaOzoPzNtF11rIpGFgj7QqoItBR+nG/LIKo8aAg6ZIqqK42iWpHTkVrL8R32zgvybMjuqpMoLKkOE+/QSirtM0dFQAThOO2IquGFqEGPCNqNb84BaNslub6teI9ujQKj6lxBYvbl2MbcG6mzYW0b2BrwafL8ss/sT2NHpHjW4omtvkod2LkSXhIkB6CQnLwRE+Y3bel+i9l7d+AUfN9722Y55/Vlt0ezrdlPRBeqEywnpRKbqJyke9BL32wR9jTHP/i0K3Zr68rEIauVTF5ZF9yuVIeF8SCjp9wF4PNHpH04pAtlxIJLcCOkf+HForn3oTLko5MMgRNJIwE8uBAaMizybS7nZSBFoQ25DzQ7EbaA/J9FO3r36RckoWITlot6v38RK2HqHl+BeufiiPd7kWnrp3/SyGZU5esI+TKhcWwwilFjDJlExjEGTYh7vjQoz0HKoGITYtRT4SM2M52CDmjXOF6OLdIIj6RpUfuiAu1eoaLphmXyuHWSjDDCcmMg8ZRYzW3TjnKUIotpYBrwWg7wX3nxcZ3rfkc4gMjff3CLdvm3gzGAkACLRHe96KE+XJBiyIuQV8EACW3B8AA8pRwR+55/2Svuv2MiAoqUeUycFVzNaT2UinyuCHVMm9NMa2OksV2bUgHEkxMjC9+ICXG40ZfvmZNegFqj2H/fnIBoIQDldetyiLNlufxxaXCspvMAhNZuNf5mGuI1mPmSPf6MfJvur/7e1BpNtcoLhK4IgRlls95lPB/yY6lvblnPuizTg2AKagRpr5UsInE2yNscS/2Ci62TYXwheknSmeNwD5EH8oc4H7CsdWeaUzkrxdzg/ahtGwS7WY7F6m53v5LeQOGbjNlcibSzJ8SX7HaGjD3Z9Mcsxh/OC1aID0rvEt/72w6x277ywgSva32HuXbhIsGgwfv0czG21YqB4JMCGvcch1IM2S3aqPOO5wzbY+kk8xsHe3UETnQ16cErSDA46Q0z/urnwMlQyQun2j5NeJbARe9musv/Pz+PVUivWAP86P+jKs5eHV6akt7fM7Bpdl3exHl64afbgno84CdPXGScrhzsJComGuoqnkbLfd/KwpHBdvZmLO+K8Tzc/aOmD5fM64KM/vWGvxA81CweEdNPshwMe/ZDF+w51huOf6X2TndUbmAduR/V/YyEB+Lpdgw2A8vEMtJfFdewVOEOFn8ZSIS2YlyeR7H7aA3y5zIJ6vlClnn+hhOEPRhpHeXJN69DSO5Wlyd7IAJsFuViDLyfA3lit7ITrmQaxsR1yvqnZRzjaPofm8ztdrxbAHcwIn/WlFxiWbr4FPJ8=,iv:HWPDgW54pUW7tIMZ4rl2ngYrcziXI8Op42tjyBCH2OI=,tag:6NuyqQIIZbYhpa1IH+q48Q==,type:str]",
+	"sops": {
+		"lastmodified": "2026-12-05T23:01:20Z",
+		"mac": "ENC[AES256_GCM,data:nhZHQNOjjPqI+MFNZdFFHMo4V0QOtds2VCBeQvNwxswSumr1Q3EufOBn6DqWbDE/rTe3kIgp8m3jl9AtLmD+3xzlNmrCUj9/EigrN+Qa2FhviigKUsz1Kr1VUqEHAKqDZuDvqlShHQnqVvPq+9CqOMf+zWtajQcxOUXxvYY3310=,iv:+reL211v39ufBHCQjJikKyLoW5oZI0SaE42y0u9ZznM=,tag:GrtOuRWGo9k/wnhGj4tVRQ==,type:str]",
+		"pgp": [
+			{
+				"created_at": "2026-12-05T23:01:20Z",
+				"enc": "-----BEGIN PGP MESSAGE-----\n\nhF4D0eQyNvjWK+QSAQdAEcOZmLs708Xe7lTq+oKXYyaonQaGD+ZXgjgX4skUswUw\novCZy6m2mVixwDrkJYicHSzZv20z0qd2HfKlR2xdeC/FpeeyiNVVpxTy9lFaglKP\n0l4B9gezx+XK80PMzVb1DtWDT/xbcYFKeTmvLceFPuvs/RKi5/IeZqkzmnwx+rXd\nhNWmFsMBNAtaaQNL4I7ftYEgCr6ZL9DiIl2Zp3y8qaDa0FIHWQlhSus08FW7Ik5W\n=lBE7\n-----END PGP MESSAGE-----",
+				"fp": "341059A8D566DE30B4B67FC5FC89A70AC65168FD"
+			}
+		],
+		"version": "3.13.3"
+	}
+}
